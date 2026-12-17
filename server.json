@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bugzly2-lang/mapahoteli-mcp",
+  "title": "MapaHoteli.pl — Live Polish Hotel Prices & 30-Day History",
+  "description": "Live Polish hotel prices, 14-day calendars & 30-day medians for 1,650+ hotels across 45 cities.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mapahoteli.pl",
+  "icons": [
+    {
+      "src": "https://mapahoteli.pl/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/bugzly2-lang/mapahoteli-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mapahoteli.pl/api/mcp"
+    }
+  ]
+}

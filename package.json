@@ -1,0 +1,32 @@
+{
+  "name": "mapahoteli-mcp",
+  "version": "1.0.0",
+  "description": "MCP server and public API client for live Polish hotel prices across 45 cities & resorts (mapahoteli.pl)",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "mapahoteli-mcp": "./index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hotels",
+    "poland",
+    "travel",
+    "hotel-prices",
+    "mapahoteli",
+    "warsaw",
+    "krakow",
+    "karpacz",
+    "gdynia"
+  ],
+  "homepage": "https://mapahoteli.pl",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bugzly2-lang/mapahoteli-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
