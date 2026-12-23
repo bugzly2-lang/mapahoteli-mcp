@@ -99,8 +99,11 @@ curl -s -X POST https://mapahoteli.pl/api/mcp \
 ## Links
 
 - **Live Price Map:** [https://mapahoteli.pl](https://mapahoteli.pl)
+- **Hotel Price History Tracker (PL):** [https://mapahoteli.pl/historia-cen-hoteli/](https://mapahoteli.pl/historia-cen-hoteli/)
+- **Poland Hotel Price History Tracker (EN):** [https://mapahoteli.pl/en/poland-hotel-price-history/](https://mapahoteli.pl/en/poland-hotel-price-history/)
 - **Mountain Resorts Price Index:** [https://mapahoteli.pl/kurorty-gorskie/](https://mapahoteli.pl/kurorty-gorskie/)
 - **Baltic Sea Resorts Price Index:** [https://mapahoteli.pl/kurorty-nadmorskie/](https://mapahoteli.pl/kurorty-nadmorskie/)
+- **MCP Documentation:** [https://mapahoteli.pl/mcp/](https://mapahoteli.pl/mcp/)
 
 ## License
 
